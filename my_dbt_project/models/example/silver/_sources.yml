@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: bronze
+    catalog: dev_catalog
+    schema: bronze
+    tables:
+      - name: vitec_energy_usage
+      
+models:
+  - name: vitec_energy_usage
+    columns:
+      - name: vitec_id
+        tests:
+          - unique
+          - not_null
