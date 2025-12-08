@@ -1,0 +1,11 @@
+my_dbt_project:
+  outputs:
+    dev:
+      catalog: dbt-catalog
+      host: adb-1105215007729921.1.azuredatabricks.net
+      http_path: sql/protocolv1/o/1105215007729921/1010-134821-zoipnwp
+      schema: dbt-schema
+      threads: 4
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
